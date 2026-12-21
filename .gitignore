@@ -1,0 +1,10 @@
+downloads/
+.release-list-*.json*
+.github-token
+.env*
+*.zip
+*.bak*
+*.part*
+node_modules/
+extracted/
+.DS_Store

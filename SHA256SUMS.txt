@@ -1,0 +1,2 @@
+fa8f8f770aeb9aad1c80645e9a8e979e47b07c6e2bc54a80646635d032972114  Antigravity-macOS.zip
+c2e4ea251fbfb70bcf5fdbd0c276236482af59609df57efd4fd353ecd2dda4ec  Antigravity-Windows.zip
